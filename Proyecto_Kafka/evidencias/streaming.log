@@ -1,0 +1,63 @@
+[2026-12-03 22:18:09 UTC] $ sudo docker exec -e PYSPARK_PYTHON=python3 -e PYSPARK_DRIVER_PYTHON=python3 -e PYTHONIOENCODING=utf-8 spark-master /spark/bin/spark-submit --master local[1] --packages org.apache.spark:spark-sql-kafka-0-10_2.11:2.4.0 --driver-java-options -Dlog4j.configuration=file:/tmp/curso_spark/log4j.properties /tmp/procesamiento_spark.py streaming > streaming.log 2> streaming_stderr.log
+Streaming iniciado | tópico=bicing_saturacion_Alejotnt | checkpoint=/tmp/bicing_Alejotnt/checkpoint_streaming
+
+[micro-lote 0] mensajes nuevos desde Kafka: 0
+
+[micro-lote 1] mensajes nuevos desde Kafka: 547
++--------+--------+
+|consulta|mensajes|
++--------+--------+
+|1       |547     |
++--------+--------+
+
+observaciones acumuladas: 547 | estaciones vigentes (1 por estación): 547
+
+==============================================================================
+INDICADORES EN STREAMING tras el micro-lote 1
+==============================================================================
+fecha_calculo (UTC)                       : 2026-12-03 22:21:48
+total_estaciones                          : 547
+estaciones_sin_espacios_libres (Ind. 1)   : 18
+estaciones_con_espacios_libres            : 529
+porcentaje_estaciones_sin_espacios_libres : 3.29 % (Ind. 2)
+ultimo_reporte_considerado (UTC)          : 2026-12-03 22:21:23
+
+[micro-lote 2] mensajes nuevos desde Kafka: 547
++--------+--------+
+|consulta|mensajes|
++--------+--------+
+|2       |547     |
++--------+--------+
+
+observaciones acumuladas: 1094 | estaciones vigentes (1 por estación): 547
+
+==============================================================================
+INDICADORES EN STREAMING tras el micro-lote 2
+==============================================================================
+fecha_calculo (UTC)                       : 2026-12-03 22:22:43
+total_estaciones                          : 547
+estaciones_sin_espacios_libres (Ind. 1)   : 19
+estaciones_con_espacios_libres            : 528
+porcentaje_estaciones_sin_espacios_libres : 3.47 % (Ind. 2)
+ultimo_reporte_considerado (UTC)          : 2026-12-03 22:22:24
+
+[micro-lote 3] mensajes nuevos desde Kafka: 547
++--------+--------+
+|consulta|mensajes|
++--------+--------+
+|3       |547     |
++--------+--------+
+
+observaciones acumuladas: 1641 | estaciones vigentes (1 por estación): 547
+
+==============================================================================
+INDICADORES EN STREAMING tras el micro-lote 3
+==============================================================================
+fecha_calculo (UTC)                       : 2026-12-03 22:23:45
+total_estaciones                          : 547
+estaciones_sin_espacios_libres (Ind. 1)   : 18
+estaciones_con_espacios_libres            : 529
+porcentaje_estaciones_sin_espacios_libres : 3.29 % (Ind. 2)
+ultimo_reporte_considerado (UTC)          : 2026-12-03 22:23:23
+
+Streaming detenido por el usuario (Ctrl+C)
